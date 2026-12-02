@@ -2,6 +2,8 @@
 
 # SafePath
 
+*A safe beginning. A clearer way forward.*
+
 **An AI-powered student companion that helps students find the right support, at the right time, inside their own institution.**
 
 SafePath is a multi-tenant platform for universities, colleges and TVET institutions. One calm, trustworthy companion sits at the centre of the student experience and connects students to 15 specialised support modules and to real human support when it matters.
